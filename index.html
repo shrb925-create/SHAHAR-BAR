@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>תיק העבודות שלי</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f2f5fb;color:#1b2942}
+header{background:linear-gradient(120deg,#17233b,#315b91);color:white;padding:58px 22px;text-align:center}
+header h1{font-size:clamp(30px,5vw,48px);margin:0 0 12px}
+header p{margin:0;color:#dbe8fb;font-size:18px}
+main{max-width:1000px;margin:36px auto;padding:0 20px}
+h2{font-size:25px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:white;border:1px solid #dce4f0;border-radius:18px;padding:22px;box-shadow:0 8px 25px #20365b12}
+.icon{font-size:42px;margin-bottom:12px}
+.card h3{margin:0 0 9px;font-size:21px}
+.card p{color:#5d6b82;line-height:1.6;margin:0 0 18px}
+a.button{display:inline-block;background:#3678e5;color:white;text-decoration:none;padding:11px 17px;border-radius:10px;font-weight:bold}
+a.button:hover{background:#245fbd}
+.note{margin-top:24px;color:#66748a;font-size:14px}
+footer{text-align:center;color:#7a879a;padding:35px 15px}
+</style>
+</head>
+<body>
+<header>
+  <h1>תיק העבודות שלי</h1>
+  <p>ברוכים הבאים! כאן אפשר לראות את הפרויקטים שבניתי.</p>
+</header>
+<main>
+  <h2>הפרויקטים שלי</h2>
+  <section class="grid">
+    <article class="card">
+      <div class="icon">📰</div>
+      <h3>חדר החדשות של הכיתה</h3>
+      <p>פרויקט אינטראקטיבי עם חמישה רובוטים שעובדים יחד כדי להכין עמוד לעיתון הכיתה. כולל לוח משימות, אנימציות ותשעה שלבי עבודה.</p>
+      <a class="button" href="newsroom.html">לצפייה בפרויקט</a>
+    </article>
+    <article class="card">
+      <div class="icon">💡</div>
+      <h3>פרויקט נוסף</h3>
+      <p>כאן אפשר להוסיף בהמשך פרויקט נוסף, תיאור קצר וקישור אליו.</p>
+      <a class="button" href="#" onclick="alert('אפשר להחליף את הכרטיס הזה בפרויקט הבא שלך.');return false;">בקרוב</a>
+    </article>
+  </section>
+  <p class="note">אפשר לערוך את הכותרת, התיאור ולהוסיף פרויקטים נוספים בכל זמן.</p>
+</main>
+<footer>תיק העבודות שלי · נבנה ב־HTML ו־CSS</footer>
+</body>
+</html>
